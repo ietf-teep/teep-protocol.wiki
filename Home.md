@@ -27,8 +27,8 @@ Initially it was developed for bringing the implementation at the Hacakthon of t
 
 The TEEP-device confirms the TEEP Protocol specification by running it on all Intel SGX, ARM OP-TEE and RISC-V Keystone. 
 
-* [README documentation in pdf](files/ta-ref-open/teep-device.pdf)
+* [README documentation in pdf](files/teep-device-open/teep-device.pdf)
 
-* [Tar file of README documentation in html](files/ta-ref-open/teep-device_readme_html.tar.gz)
+* [Tar file of README documentation in html](files/teep-device-open/teep-device_readme_html.tar.gz)
 
-* [Tar file of Source code](files/ta-ref-open/teep-device-master.tar.gz)
+* [Tar file of Source code](files/teep-device-open/teep-device-master.tar.gz)
