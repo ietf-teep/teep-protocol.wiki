@@ -25,7 +25,7 @@ The objective for creating the TA-ref was that initial assets were all developed
 
 ## [TEEP-device] TEEP Protocol implementation on top of ta-ref
 
-The objective of TEEP-device was to confirm the protocol specification in the draft by trying to implement it and finding issues, revising for purifying the draft to be purified for the RFC.
+The objective of TEEP-device was to confirm the protocol specification in the draft by trying to implement it and to find issues and/or points to revise to improve perfection for the RFC.
 
 Initially it was developed for bringing the implementation at the Hacakthon of the IETF and try it for interoperability with other implementations.
 
