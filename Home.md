@@ -6,7 +6,7 @@ The TEEP is for Vendors who develop products with CPU or SoC require Secure Upda
 
 * [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
-* ![Relationship of TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship.png)
+* ![Relationship of TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-1.png)
 
 ## [TA-ref] Portable Programing Environment and API on Trusted Execution Environment (TEE)
 
