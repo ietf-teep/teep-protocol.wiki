@@ -10,11 +10,11 @@ The TEEP is for Vendors who develop products with CPU or SoC require Secure Upda
 
 ## [TA-ref] Portable Programing Environment and API on Trusted Execution Environment (TEE)
 
-The objective of TA-ref is an SDK to provide portable APIs for TEE programing across on Intel SGX, ARM OP-TEE and RISC-V Keystone.
+The objective of TA-Ref is an SDK to provide a portable programming environment on Intel SGX, ARM OP-TEE and RISC-V Keystone.
 
-It provides subsets of Global Platform API on Intel, ARM and RISC-V with header files for programing environments and tutorials.
+It provides subsets of Global Platform API with tutorials and header files for programming.
 
-The objective for creating the TA-ref was that initial assets were all developed on top of OP-TEE and did not want to implement them from scratch on other CPUs, so decided to create thin API layer on SGX and RISC-V to run them all.
+The intention of creating the TA-Ref was that initial assets were all developed on top of OP-TEE and preferred avoiding to implement them from scratch on other CPUs by having an abstraction layer over SGX and RISC-V to run them all.
 
 * [README documentation in pdf](files/ta-ref-open/ta-ref.pdf)
 
