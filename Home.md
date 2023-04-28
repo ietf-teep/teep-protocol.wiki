@@ -6,6 +6,8 @@ The TEEP is for Vendors who develop products with CPU or SoC require Secure Upda
 
 * [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
+* ![Relationship of TA-Ref and TEEP-Device](files/teep-device-open/TA-Ref_TEEP-Device-relationship.png)
+
 ## [TA-ref] Portable Programing Environment and API on Trusted Execution Environment (TEE)
 
 The objective of TA-ref is an SDK to provide portable APIs for TEE programing across on Intel SGX, ARM OP-TEE and RISC-V Keystone.
