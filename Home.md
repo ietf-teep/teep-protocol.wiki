@@ -6,7 +6,15 @@ The TEEP is for Vendors who develop products with CPU or SoC require Secure Upda
 
 * [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
+## TA-Ref and TEEP-Device, one of the implementations of TEEP Protocol
+
 * ![Relationship of TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-1.png)
+
+1. Providing docker image for setting up development environments.
+2. All the sources having copyright notice, license sentences and SPDX identifier on them, which is getting important for recent Software Supply Chain.
+3. Providing Makefile and build instructions.
+4. Providing CI scripts (gitlab) what was used during the development.
+5. Providing all git log.
 
 ## [TA-ref] Portable Programing Environment and API on Trusted Execution Environment (TEE)
 
