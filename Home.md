@@ -8,7 +8,7 @@ The TEEP is for vendors who develop products with a CPU or SoC that require secu
 
 ## TA-Ref and TEEP-Device, one of the implementations of TEEP Protocol
 
-* ![Relationship of TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-1.png)
+* ![Relationship of TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-2.png)
 
 1. Providing Docker images for setting up development environments.
 2. All sources have copyright notices, license sentences, and SPDX identifiers on them, which is becoming increasingly important for the recent Software Supply Chain.
