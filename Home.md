@@ -2,7 +2,7 @@
 
 ## Introduction of TEEP
 
-The TEEP is for Vendors who develop products with CPU or SoC require Secure Update of software and data.
+The TEEP is for vendors who develop products with a CPU or SoC that require secure updates of Software and Data.
 
 * [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
@@ -10,19 +10,19 @@ The TEEP is for Vendors who develop products with CPU or SoC require Secure Upda
 
 * ![Relationship of TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-1.png)
 
-1. Providing docker image for setting up development environments.
-2. All the sources having copyright notice, license sentences and SPDX identifier on them, which is getting important for recent Software Supply Chain.
-3. Providing Makefile and build instructions.
-4. Providing CI scripts (gitlab) what was used during the development.
-5. Providing all git log.
+1. Providing Docker images for setting up development environments.
+2. All sources have copyright notices, license sentences, and SPDX identifiers on them, which is becoming increasingly important for the recent Software Supply Chain.
+3. Providing Makefiles and build instructions.
+4. Providing CI scripts (GitLab) that were used during development.
+5. Providing all Git logs.
 
 ## [TA-ref] Portable Programing Environment and API on Trusted Execution Environment (TEE)
 
-The objective of TA-Ref is an SDK to provide a portable programming environment on Intel SGX, ARM OP-TEE and RISC-V Keystone.
+The objective of TA-Ref is to provide an SDK that offers a portable programming environment for Intel SGX, ARM OP-TEE, and RISC-V Keystone.
 
-It provides subsets of Global Platform API with tutorials and header files for programming.
+It provides subsets of the Global Platform API along with tutorials and header files for programming.
 
-The intention of creating the TA-Ref was that initial assets were all developed on top of OP-TEE and preferred avoiding to implement them from scratch on other CPUs by having an abstraction layer over SGX and RISC-V to run them all.
+The intention behind creating TA-Ref was to avoid the need for implementing initial assets from scratch on other CPUs. Instead, an abstraction layer was developed over SGX and RISC-V to enable running them all. These initial assets were originally developed on top of OP-TEE.
 
 * [README documentation in pdf](files/ta-ref-open/ta-ref.pdf)
 
@@ -37,11 +37,11 @@ The intention of creating the TA-Ref was that initial assets were all developed 
 
 ## [TEEP-device] TEEP Protocol implementation on top of ta-ref
 
-The objective of TEEP-device was to confirm the protocol specification in the draft by trying to implement it and to find issues and/or points to revise to improve perfection for the RFC.
+The objective of the TEEP-Device was to confirm the protocol specification in the draft by attempting to implement it and identifying any issues and/or points to revise in order to improve perfection for the RFC.
 
-Initially it was developed for bringing the implementation at the Hacakthon of the IETF and try it for interoperability with other implementations.
+Initially, it was developed to bring the implementation to the Hackathon of the IETF and test it for interoperability with other implementations.
 
-The TEEP-device confirms the TEEP Protocol specification by running it on all Intel SGX, ARM OP-TEE and RISC-V Keystone. 
+The TEEP-Device confirms the TEEP Protocol specification by running it on all Intel SGX, ARM OP-TEE, and RISC-V Keystone.
 
 * [README documentation in pdf](files/teep-device-open/teep-device.pdf)
 
