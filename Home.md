@@ -6,7 +6,19 @@ The TEEP is for vendors who develop products with a CPU or SoC that require secu
 
 * [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
+Top page of the TEEP draft at IETF:
+https://datatracker.ietf.org/wg/teep/about/
+
+These are the key drafts:
+TEEP Architecture: https://datatracker.ietf.org/doc/draft-ietf-teep-architecture/
+TEEP over HTTP: https://datatracker.ietf.org/doc/draft-ietf-teep-otrp-over-http/
+TEEP Protocol: https://datatracker.ietf.org/doc/draft-ietf-teep-protocol/
+
 ## TA-Ref and TEEP-Device, one of the implementations of TEEP Protocol
+
+The TEEP implementation is based on three drafts: the TEEP Architecture draft serves as the design basis, the TEEP Messages are transmitted over HTTP using the TEEP over HTTP draft, and the TEEP Protocol draft defines the format of the TEEP Messages.
+
+It consists of two components: the TA-Ref and the TEEP-Device.
 
 * ![Relationship of TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-2.png)
 
