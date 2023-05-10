@@ -2,7 +2,7 @@
 
 ## Introduction of TEEP
 
-The TEEP is for vendors who develop products with a CPU or SoC that require secure updates of Software and Data.
+TEEP is for vendors who develop products with a CPU or SoC that requires secure updates of Software and Data.
 
 * [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
