@@ -28,7 +28,7 @@ It consists of two components: the TA-Ref and the TEEP-Device.
 4. Providing CI scripts (GitLab) that were used during development.
 5. Providing all Git logs.
 
-## [TA-ref] Portable Programing Environment and API on Trusted Execution Environment (TEE)
+## [TA-Ref] Portable Programing Environment and API on Trusted Execution Environment (TEE)
 
 The objective of TA-Ref is to provide an SDK that offers a portable programming environment for Intel SGX, ARM OP-TEE, and RISC-V Keystone.
 
@@ -47,7 +47,7 @@ The intention behind creating TA-Ref was to avoid the need for implementing init
 * [Tar file of Source code](files/ta-ref-open/ta-ref_teep-master.tar.gz)
 
 
-## [TEEP-device] TEEP Protocol implementation on top of ta-ref
+## [TEEP-Device] TEEP Protocol implementation on top of TA-Ref
 
 The objective of the TEEP-Device was to confirm the protocol specification in the draft by attempting to implement it and identifying any issues and/or points to revise in order to improve perfection for the RFC.
 
