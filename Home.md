@@ -1,4 +1,4 @@
-# IETF TEEP Working Group wiki page
+# IETF TEEP Protocol wiki page
 
 ## Introduction of TEEP
 
