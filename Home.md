@@ -10,9 +10,9 @@ Top page of the TEEP draft at IETF:
 https://datatracker.ietf.org/wg/teep/about/
 
 These are the key drafts:
-TEEP Architecture: https://datatracker.ietf.org/doc/draft-ietf-teep-architecture/
-TEEP over HTTP: https://datatracker.ietf.org/doc/draft-ietf-teep-otrp-over-http/
-TEEP Protocol: https://datatracker.ietf.org/doc/draft-ietf-teep-protocol/
+* TEEP Architecture: https://datatracker.ietf.org/doc/draft-ietf-teep-architecture/
+* TEEP over HTTP: https://datatracker.ietf.org/doc/draft-ietf-teep-otrp-over-http/
+* TEEP Protocol: https://datatracker.ietf.org/doc/draft-ietf-teep-protocol/
 
 ## TA-Ref and TEEP-Device, one of the implementations of TEEP Protocol
 
