@@ -4,12 +4,13 @@
 
 To simplify the life of developers interacting with Trusted Applications in a Trusted Execution Environment (TEE), an interoperable protocol for managing TAs running in different TEEs of various devices is needed - the TEEP protocol.
 
-* [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
+[Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
 The charter page of the TEEP working group can be found at:
 https://datatracker.ietf.org/wg/teep/about/
 
 These are the main working group documents:
+
 * TEEP Architecture: https://datatracker.ietf.org/doc/draft-ietf-teep-architecture/
 * TEEP over HTTP: https://datatracker.ietf.org/doc/draft-ietf-teep-otrp-over-http/
 * TEEP Protocol: https://datatracker.ietf.org/doc/draft-ietf-teep-protocol/
@@ -26,7 +27,7 @@ This implementation is based on three drafts:
 
 The implementation consists of two components: the TA-Ref and the TEEP-Device
 
-* ![Relationship between TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-2.png)
+![Relationship between TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-2.png)
 
 1. Providing Docker images for setting up development environments.
 2. All sources have copyright notices, license statements, and SPDX identifiers, which are becoming increasingly important for the software supply chain purposes.
