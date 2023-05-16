@@ -21,8 +21,8 @@ This section describes one of the TEEP protocol implementations.
 
 This implementation is based on three drafts: 
 
-- The TEEP architecture draft serves as the design foundation, 
-- TEEP messages are transmitted over HTTP, as described in the TEEP over HTTP draft, and 
+- The TEEP architecture draft serves as the design foundation.
+- TEEP messages are transmitted over HTTP, as described in the TEEP over HTTP draft.
 - The TEEP protocol draft defines the format of the TEEP messages.
 
 The implementation consists of two components: the TA-Ref and the TEEP-Device
