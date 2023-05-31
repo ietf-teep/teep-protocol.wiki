@@ -1,8 +1,11 @@
-# IETF TEEP Protocol Wiki Page
+# IETF Trusted Execution Environment Provisioning (TEEP) Protocol Wiki Page
 
 ## Introduction
 
 To simplify the life of developers interacting with Trusted Applications in a Trusted Execution Environment (TEE), an interoperable protocol for managing TAs running in different TEEs of various devices is needed - the TEEP protocol.
+
+TEEP is the first protocol draft to adopt Concise Binary Object Representation (CBOR).
+Suitable for constrained devices and IoT while keeping similarity of JSON.
 
 [Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
