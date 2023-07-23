@@ -48,11 +48,11 @@ The intention behind creating TA-Ref was to avoid the need for implementing init
 
 * [README documentation in pdf](files/ta-ref-open/ta-ref.pdf)
 
-* [Tar file of README documentation in html](files/ta-ref-open/html_readme.tar.gz)
+* [README documentation in html](https://mcd500.github.io/ta-ref_readme_html/)
 
 * [API documentation in pdf](files/ta-ref-open/ta-ref-spec.pdf)
 
-* [Tar file of API documentation in html](files/ta-ref-open/html_spec.tar.gz)
+* [API documentation in html](https://mcd500.github.io/ta-ref_spec_html/)
 
 * [Repo on github](https://github.com/mcd500/ta-ref)
 
@@ -69,7 +69,7 @@ The TEEP-Device confirms the TEEP Protocol specification by running it on Intel 
 
 * [README documentation in pdf](files/teep-device-open/teep-device.pdf)
 
-* [Tar file of README documentation in html](files/teep-device-open/teep-device_readme_html.tar.gz)
+* [README documentation in html](https://mcd500.github.io/teep-device_readme_html/)
 
 * [Repo on github](https://github.com/mcd500/teep-device)
 
