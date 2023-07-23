@@ -14,9 +14,9 @@ https://datatracker.ietf.org/wg/teep/about/
 
 These are the main working group documents:
 
-* TEEP Architecture: https://datatracker.ietf.org/doc/draft-ietf-teep-architecture/
-* TEEP over HTTP: https://datatracker.ietf.org/doc/draft-ietf-teep-otrp-over-http/
-* TEEP Protocol: https://datatracker.ietf.org/doc/draft-ietf-teep-protocol/
+* TEEP Architecture RFC9397: https://www.rfc-editor.org/info/rfc9397
+* TEEP over HTTP I.D.: https://datatracker.ietf.org/doc/draft-ietf-teep-otrp-over-http/
+* TEEP Protocol I.D.: https://datatracker.ietf.org/doc/draft-ietf-teep-protocol/
 
 ## Implementations
 
