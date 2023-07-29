@@ -7,7 +7,7 @@ To simplify the life of developers interacting with Trusted Applications in a Tr
 TEEP is the first protocol draft to adopt Concise Binary Object Representation (CBOR).
 Suitable for constrained devices and IoT while keeping similarity of JSON.
 
-[Introduction, objective and use cases of TEEP](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
+[Link to the slide: <b>Introduction, objective and use cases of TEEP</b>](files/2023-IETF-TEEP-activity-2023-04-18-1.pdf)
 
 The charter page of the TEEP working group can be found at:
 https://datatracker.ietf.org/wg/teep/about/
