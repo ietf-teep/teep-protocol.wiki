@@ -31,6 +31,7 @@ This implementation is based on three drafts:
 The implementation consists of two components: the TA-Ref and the TEEP-Device
 
 ![Relationship between TA-Ref and TEEP-Device](files/TA-Ref_TEEP-Device-relationship-2.png)
+![TEEP-Architecture, TA-Ref and TEEP-Device](files/TEEP_Architecture_TA-Ref_TEEP-Device.png)
 
 1. Providing Docker images for setting up development environments.
 2. All sources have copyright notices, license statements, and SPDX identifiers, which are becoming increasingly important for the software supply chain purposes.
