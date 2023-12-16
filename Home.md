@@ -52,7 +52,7 @@ The intention behind creating TA-Ref was to avoid the need for implementing init
 
 * [API documentation in pdf](files/ta-ref-open/ta-ref-spec.pdf)
 
-* [API documentation in html](https://mcd500.github.io/ta-ref_spec_html/)
+* [API documentation in html](https://mcd500.github.io/ta-ref_spec_html/annotated.html)
 
 * [Repo on github](https://github.com/mcd500/ta-ref)
 
