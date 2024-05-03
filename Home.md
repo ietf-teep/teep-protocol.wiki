@@ -57,8 +57,6 @@ The intention behind creating TA-Ref was to avoid the need for implementing init
 
 * [Repo on github](https://github.com/mcd500/ta-ref)
 
-* [Tar file of Source code](files/ta-ref-open/ta-ref_teep-master.tar.gz)
-
 
 ## [TEEP-Device] TEEP Protocol Implementation on Top of TA-Ref
 
@@ -73,5 +71,3 @@ The TEEP-Device confirms the TEEP Protocol specification by running the same cod
 * [README documentation in html](https://mcd500.github.io/teep-device_readme_html/)
 
 * [Repo on github](https://github.com/mcd500/teep-device)
-
-* [Tar file of Source code](files/teep-device-open/teep-device-master.tar.gz)
