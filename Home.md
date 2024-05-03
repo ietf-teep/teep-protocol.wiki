@@ -64,9 +64,9 @@ The intention behind creating TA-Ref was to avoid the need for implementing init
 
 The objective of the TEEP-Device component was to validate the protocol specification and to identify any issues. This helped to improve the quality of the IETF specification.
 
-Initially, the implementation was used in the IETF hackathon events and used for interoperability testing against other implementations.
+Initially, the implementation was intended to be used in the IETF hackathon events for interoperability testing against other implementations.
 
-The TEEP-Device confirms the TEEP Protocol specification by running it on Intel SGX, ARM OP-TEE, and RISC-V Keystone.
+The TEEP-Device confirms the TEEP Protocol specification by running the same code base on top of TA-Ref which enables it to run on Intel SGX, ARM OP-TEE, and RISC-V Keystone.
 
 * [README documentation in pdf](files/teep-device-open/teep-device.pdf)
 
